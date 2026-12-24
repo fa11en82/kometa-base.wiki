@@ -20,7 +20,7 @@ official defaults, so you may already know them from Kometa's
 
 | File | What it does |
 |---|---|
-| [aura-kometa-handoff](https://github.com/fa11en82/aura-kometa-handoff) (own repo) | [AURA → Kometa hand-off](#aura--kometa-hand-off): artwork you pick in AURA (MediUX) goes into Kometa's asset folders under the names Kometa looks for |
+| [aura-kometa-handoff](https://github.com/mediux-team/aura-kometa-handoff) (own repo, stable releases on MediUX's GitHub) | [AURA → Kometa hand-off](#aura--kometa-hand-off): artwork you pick in AURA (MediUX) goes into Kometa's asset folders under the names Kometa looks for |
 | `config.yaml.template` | The main config: three Plex libraries (**Movies**, **TV Shows**, **Anime**), what Kometa builds in each, the overlays, and the settings. The logins are at the bottom, left empty for you to fill in |
 | `moviecollections/`, `tvcollections/`, `animecollections/` | My own collections (franchises, studios, universes and so on), loaded as a whole folder by each library |
 | `mytemplates.yml` | Shared templates that the collection files and playlists use (separators, IMDb/TMDb/MDBList list builders, smart filters, the optional Radarr/Sonarr settings) |
@@ -178,7 +178,8 @@ Running it on its own, a daily schedule after Kometa, Discord summaries and ever
 
 The AURA → Kometa hand-off (artwork you pick in [AURA](https://github.com/mediux-team/aura) goes into Kometa's asset
 folders under the names Kometa looks for) has moved to its own repo, with a Docker image, Windows support and the ZIP
-on every release: **[fa11en82/aura-kometa-handoff](https://github.com/fa11en82/aura-kometa-handoff)**.
+on every release. Stable releases: **[mediux-team/aura-kometa-handoff](https://github.com/mediux-team/aura-kometa-handoff)**;
+development: [fa11en82/aura-kometa-handoff](https://github.com/fa11en82/aura-kometa-handoff).
 
 ## Tips
 
@@ -200,8 +201,8 @@ on every release: **[fa11en82/aura-kometa-handoff](https://github.com/fa11en82/a
 
 ## Questions and feedback
 
-Found a bug or have an idea? [Open an issue](https://github.com/fa11en82/kometa-base/issues). For questions, or just to say
-hi, find me on Discord: [fa11en82](https://discord.com/users/495083764758872064).
+Found a bug or have an idea? [Open an issue](https://github.com/fa11en82/kometa-base/issues). For questions, or just to say hi, come to [#repo-chat](https://discord.gg/bEDxMuupYX) on my Discord server,
+or message me there: [fa11en82](https://discord.com/users/495083764758872064).
 
 ## License
 
